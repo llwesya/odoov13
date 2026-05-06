@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="bi_report_rec1" model="ir.actions.report">
+            <field name="name">Partner Aged Payable Report</field>
+            <field name="model">accounting_report.partner_ledger</field>
+            <field name="report_type">qweb-pdf</field>
+            <field name="report_name">bi_account_receivable_report.bi_report_rec</field>
+            <field name="report_file">bi_account_receivable_report.bi_report_rec</field>
+        </record>   
+    </data>
+</odoo>
